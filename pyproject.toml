@@ -1,0 +1,17 @@
+[project]
+name = "gme-cli"
+version = "0.1.0"
+description = "CLI per le API del GME (Gestore Mercati Energetici): prezzi zonali/PUN del MGP, quote e capture price fotovoltaico."
+requires-python = ">=3.11"
+dependencies = ["typer>=0.12"]
+authors = [{ name = "venetanji", email = "giovanni.lion@gmail.com" }]
+
+[project.scripts]
+gme = "gme_cli.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gme_cli"]
